@@ -1,0 +1,178 @@
+{
+ "K": 6,
+ "gamma": 0.5,
+ "numbers": [
+  "ln_mpce",
+  "ess_share_broad",
+  "ln_hhsize",
+  "internet_share"
+ ],
+ "categories": [
+  "sector_label",
+  "livelihood",
+  "two_wheeler"
+ ],
+ "category_levels": {
+  "sector_label": [
+   "Rural",
+   "Urban"
+  ],
+  "livelihood": [
+   "Casual labour",
+   "No earning activity",
+   "Regular salary",
+   "Self-employed: farming",
+   "Self-employed: non-farm"
+  ],
+  "two_wheeler": [
+   "No",
+   "Yes"
+  ]
+ },
+ "weighted_mean": [
+  8.488306073061128,
+  0.8911611649052584,
+  1.292168121153296,
+  0.5616999296410601
+ ],
+ "weighted_sd": [
+  0.5472639594365294,
+  0.07112405402429828,
+  0.5579742646259157,
+  0.3515927504080092
+ ],
+ "centres": [
+  {
+   "segment": "S1",
+   "name": "Small, older, mostly offline",
+   "MPCE_rs": 4681.252455520115,
+   "ess_share_broad": 0.9161673498417477,
+   "household_size": 1.6067109844827077,
+   "internet_share": 0.08199281382445767,
+   "sector_label": "Rural",
+   "livelihood": "No earning activity",
+   "two_wheeler": "No",
+   "standardised_numbers": [
+    -0.06758183252216018,
+    0.35158548369509973,
+    -1.4659796164340841,
+    -1.3643828413979573
+   ],
+   "category_codes": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "segment": "S2",
+   "name": "Young urban singles",
+   "MPCE_rs": 13033.645543965687,
+   "ess_share_broad": 0.9101490943418691,
+   "household_size": 1.2715890036549455,
+   "internet_share": 0.9745474692078465,
+   "sector_label": "Urban",
+   "livelihood": "No earning activity",
+   "two_wheeler": "No",
+   "standardised_numbers": [
+    1.8034868215211843,
+    0.26696916671993715,
+    -1.885213862840337,
+    1.174220853779532
+   ],
+   "category_codes": [
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "segment": "S3",
+   "name": "Rural labour families",
+   "MPCE_rs": 3059.005883071287,
+   "ess_share_broad": 0.9082551784750303,
+   "household_size": 4.86412976813195,
+   "internet_share": 0.21213704567894093,
+   "sector_label": "Rural",
+   "livelihood": "Casual labour",
+   "two_wheeler": "No",
+   "standardised_numbers": [
+    -0.8450415886831233,
+    0.2403408214600932,
+    0.5192348838030457,
+    -0.9942266544360359
+   ],
+   "category_codes": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "segment": "S4",
+   "name": "Rural farm and business families",
+   "MPCE_rs": 3716.3766619445705,
+   "ess_share_broad": 0.9038510414890881,
+   "household_size": 5.253458860413082,
+   "internet_share": 0.6759514600337018,
+   "sector_label": "Rural",
+   "livelihood": "Self-employed: farming",
+   "two_wheeler": "Yes",
+   "standardised_numbers": [
+    -0.4893463409090773,
+    0.17841891548384486,
+    0.6572320487171497,
+    0.32495417001646776
+   ],
+   "category_codes": [
+    0,
+    3,
+    1
+   ]
+  },
+  {
+   "segment": "S5",
+   "name": "Urban salaried families",
+   "MPCE_rs": 7224.124032063438,
+   "ess_share_broad": 0.9102917787623989,
+   "household_size": 3.6435580152868,
+   "internet_share": 0.8415146040362229,
+   "sector_label": "Urban",
+   "livelihood": "Regular salary",
+   "two_wheeler": "Yes",
+   "standardised_numbers": [
+    0.7251988450708978,
+    0.2689753012476594,
+    0.0014204235812501865,
+    0.7958488167644221
+   ],
+   "category_codes": [
+    1,
+    2,
+    1
+   ]
+  },
+  {
+   "segment": "S6",
+   "name": "Light essentials, big purchases",
+   "MPCE_rs": 5912.981768520761,
+   "ess_share_broad": 0.7606469880164357,
+   "household_size": 3.5155101126036095,
+   "internet_share": 0.6152866010746848,
+   "sector_label": "Rural",
+   "livelihood": "Casual labour",
+   "two_wheeler": "Yes",
+   "standardised_numbers": [
+    0.35924061155027953,
+    -1.8350216207337515,
+    -0.0626973036966402,
+    0.15241119554211396
+   ],
+   "category_codes": [
+    0,
+    0,
+    1
+   ]
+  }
+ ]
+}

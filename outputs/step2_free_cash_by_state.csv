@@ -1,0 +1,73 @@
+state,area,sample households,median free cash main Rs,median free cash broad Rs,% households free cash >= Rs 2000 (main),% households free cash >= Rs 2000 (broad)
+A & N Islands,Rural,641,10375,4313,96.9,75.1
+A & N Islands,Urban,359,11026,3086,99.1,63.8
+Andhra Pradesh,Rural,6306,5953,1693,84.4,43.4
+Andhra Pradesh,Urban,4159,6882,1833,89.2,47.0
+Arunachal Pradesh,Rural,2653,11226,4386,99.8,93.6
+Arunachal Pradesh,Urban,1420,12224,4761,99.5,88.8
+Assam,Rural,6053,5548,1847,96.9,45.0
+Assam,Urban,2519,7854,2307,96.4,59.1
+Bihar,Rural,13656,5097,1536,96.4,33.0
+Bihar,Urban,3599,6443,1831,97.4,45.3
+Chandigarh,Rural,359,12872,4055,100.0,87.6
+Chandigarh,Urban,359,17698,4848,100.0,90.1
+Chhattisgarh,Rural,2856,4498,1396,86.8,28.5
+Chhattisgarh,Urban,2112,6461,1856,91.1,46.2
+Dadra & Nagar Haveli and Daman & Diu,Rural,354,6257,1472,90.5,33.7
+Dadra & Nagar Haveli and Daman & Diu,Urban,344,6335,1765,98.4,43.8
+Delhi,Rural,310,11286,3780,100.0,82.0
+Delhi,Urban,3049,11091,3437,99.7,82.2
+Goa,Rural,360,11703,2965,97.0,66.4
+Goa,Urban,360,11463,2923,97.9,69.7
+Gujarat,Rural,5699,6377,1508,94.5,35.6
+Gujarat,Urban,5572,8109,1671,95.1,41.9
+Haryana,Rural,2785,8430,2219,98.0,54.8
+Haryana,Urban,2478,9951,2874,99.4,66.2
+Himachal Pradesh,Rural,1355,7320,1740,98.3,44.0
+Himachal Pradesh,Urban,1051,7668,1993,97.7,50.0
+Jammu & Kashmir,Rural,1782,7174,1581,98.6,40.3
+Jammu & Kashmir,Urban,1800,8514,1911,98.1,47.6
+Jharkhand,Rural,3866,4214,1135,89.2,21.2
+Jharkhand,Urban,2465,6674,1654,95.5,42.1
+Karnataka,Rural,6728,7320,2280,95.3,56.8
+Karnataka,Urban,5805,8364,2439,95.7,59.5
+Kerala,Rural,3883,7799,1833,95.8,46.6
+Kerala,Urban,3517,8937,2224,96.1,53.4
+Ladakh,Rural,360,6482,1899,99.7,48.0
+Ladakh,Urban,360,8913,2620,99.0,61.7
+Lakshadweep,Rural,249,9330,2527,96.8,63.7
+Lakshadweep,Urban,356,6506,1470,91.4,37.3
+Madhya Pradesh,Rural,8426,6028,1893,95.2,46.9
+Madhya Pradesh,Urban,5679,8404,2529,98.0,63.7
+Maharashtra,Rural,11629,5912,1188,91.6,27.4
+Maharashtra,Urban,11117,8150,1474,97.1,36.6
+Manipur,Rural,1637,7659,2586,99.0,64.3
+Manipur,Urban,2607,9373,2640,98.1,64.8
+Meghalaya,Rural,2154,7136,2524,97.9,62.3
+Meghalaya,Urban,1062,10953,2715,97.8,62.8
+Mizoram,Rural,1440,10164,3769,99.8,90.4
+Mizoram,Urban,2160,14479,4900,100.0,96.0
+Nagaland,Rural,1962,9549,2838,98.7,64.6
+Nagaland,Urban,1080,12039,3314,99.5,72.5
+Odisha,Rural,6768,3903,1081,81.3,19.5
+Odisha,Urban,2445,5601,1552,85.0,40.5
+Puducherry,Rural,359,11547,3102,98.4,76.3
+Puducherry,Urban,718,10647,2722,92.5,64.8
+Punjab,Rural,3161,8280,1666,97.8,40.8
+Punjab,Urban,2810,8497,1644,97.7,40.9
+Rajasthan,Rural,8769,6949,1719,94.8,43.3
+Rajasthan,Urban,4378,8772,1932,96.1,48.3
+Sikkim,Rural,1439,14491,6350,99.2,91.4
+Sikkim,Urban,719,12943,5115,100.0,86.4
+Tamil Nadu,Rural,7484,7345,1963,90.8,49.3
+Tamil Nadu,Urban,7008,7864,1980,93.7,49.7
+Telangana,Rural,3571,7928,3014,92.6,71.1
+Telangana,Urban,3215,8176,2698,86.9,61.2
+Tripura,Rural,3240,8003,2597,98.8,70.7
+Tripura,Urban,1800,9219,3013,99.5,75.4
+Uttar Pradesh,Rural,19664,5959,1686,96.0,40.3
+Uttar Pradesh,Urban,10644,8124,2374,97.2,58.5
+Uttarakhand,Rural,1693,7801,2164,96.6,53.1
+Uttarakhand,Urban,1056,9354,2617,97.7,59.9
+West Bengal,Rural,10706,3712,1071,85.5,21.5
+West Bengal,Urban,7414,5084,1298,90.0,31.6

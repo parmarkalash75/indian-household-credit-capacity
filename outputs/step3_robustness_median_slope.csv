@@ -1,0 +1,19 @@
+area,share,spec,slope_at_median_MPCE,baseline_slope
+Rural,food_share,+ ln(MPCE) squared,-0.09119145742519214,-0.09761781682106609
+Rural,food_share,+ state fixed effects,-0.1050480110217783,-0.09761781682106609
+Rural,food_share,budget excludes durables,-0.08038341027361338,-0.09761781682106609
+Rural,ess_broad_share,+ ln(MPCE) squared,-0.03157242943852453,-0.03194870269960811
+Rural,ess_broad_share,+ state fixed effects,-0.03527633653220899,-0.03194870269960811
+Rural,ess_broad_share,budget excludes durables,0.0014912298060345494,-0.03194870269960811
+Rural,ess_main_share,+ ln(MPCE) squared,-0.055316183794776846,-0.05349646943256065
+Rural,ess_main_share,+ state fixed effects,-0.0461529574812408,-0.05349646943256065
+Rural,ess_main_share,budget excludes durables,-0.023626323150169135,-0.05349646943256065
+Urban,food_share,+ ln(MPCE) squared,-0.11200421389603549,-0.11522554498361363
+Urban,food_share,+ state fixed effects,-0.12226320543684743,-0.11522554498361363
+Urban,food_share,budget excludes durables,-0.11103422646832009,-0.11522554498361363
+Urban,ess_broad_share,+ ln(MPCE) squared,-0.02168444299553908,-0.02094062531329465
+Urban,ess_broad_share,+ state fixed effects,-0.021506088962428754,-0.02094062531329465
+Urban,ess_broad_share,budget excludes durables,0.00159884069923295,-0.02094062531329465
+Urban,ess_main_share,+ ln(MPCE) squared,-0.02980373094456895,-0.024037514852086928
+Urban,ess_main_share,+ state fixed effects,-0.02231220971211812,-0.024037514852086928
+Urban,ess_main_share,budget excludes durables,0.00624213134528437,-0.024037514852086928

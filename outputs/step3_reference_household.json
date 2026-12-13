@@ -1,0 +1,14 @@
+{
+ "Rural": {
+  "median_MPCE": 3674.2,
+  "median_hh_size": 4.0,
+  "households": 154357,
+  "households_crore": 19.38
+ },
+ "Urban": {
+  "median_MPCE": 5956.4,
+  "median_hh_size": 4.0,
+  "households": 107596,
+  "households_crore": 9.79
+ }
+}

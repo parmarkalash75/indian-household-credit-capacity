@@ -1,0 +1,97 @@
+weighted cost: 644717681  iterations: 41
+segment                             name   MPCE_rs  ess_share_broad  household_size  internet_share sector_label             livelihood two_wheeler
+     S1     Small, older, mostly offline  4681.252            0.916           1.607           0.082        Rural    No earning activity          No
+     S2              Young urban singles 13033.646            0.910           1.272           0.975        Urban    No earning activity          No
+     S3            Rural labour families  3059.006            0.908           4.864           0.212        Rural          Casual labour          No
+     S4 Rural farm and business families  3716.377            0.904           5.253           0.676        Rural Self-employed: farming         Yes
+     S5          Urban salaried families  7224.124            0.910           3.644           0.842        Urban         Regular salary         Yes
+     S6  Light essentials, big purchases  5912.982            0.761           3.516           0.615        Rural          Casual labour         Yes
+segment                                              S1         S2         S3         S4         S5         S6   All India
+households_crore                                  3.256      1.829      6.084      8.015      6.555      3.427      29.167
+share_of_households                               0.112      0.063      0.209      0.275      0.225      0.117       1.000
+sample_households                             25499.000  17743.000  49704.000  68569.000  67827.000  32611.000  261953.000
+rural_share                                       0.761      0.196      0.875      0.841      0.305      0.722       0.664
+median_MPCE                                    4797.057  12989.433   2980.110   3702.919   6981.336   5487.380    4152.739
+median_household_size                             2.000      1.000      5.000      5.000      4.000      4.000       4.000
+median_monthly_spending_TE                     7938.438  17233.595  14929.065  19366.665  26433.440  20576.800   18304.918
+median_ess_share_broad                            0.925      0.924      0.914      0.906      0.914      0.782       0.904
+median_ess_share_main                             0.705      0.688      0.682      0.644      0.649      0.522       0.648
+fc_broad_p10                                     69.863    173.836    452.348    677.260    778.082   2391.252     467.918
+fc_broad_p25                                    284.521    514.074    772.994   1101.663   1278.767   3192.168     923.679
+fc_broad_median                                 613.151   1280.274   1287.221   1764.971   2164.364   4452.896    1713.131
+fc_broad_p75                                   1092.583   2566.319   1949.706   2675.049   3457.554   6552.192    2969.002
+fc_broad_p90                                   1693.307   4189.824   2731.937   3739.139   5039.744  10115.949    4708.121
+fc_main_median                                 2296.554   4925.881   4699.493   6834.368   9016.205   9700.685    6383.863
+median_durables_share_of_spending                 0.029      0.029      0.034      0.044      0.043      0.117       0.042
+bought_durables_worth_over_10pct_of_spending      0.055      0.106      0.047      0.078      0.092      0.585       0.133
+durables_share_of_broad_free_cash                 0.461      0.527      0.463      0.537      0.575      0.666       0.573
+any_internet_user                                 0.169      0.995      0.689      1.000      1.000      0.930       0.834
+median_internet_share                             0.000      1.000      0.250      0.667      1.000      0.600       0.600
+any_online_purchase                               0.081      0.704      0.197      0.467      0.746      0.559       0.456
+online_payment_for_services                       0.064      0.619      0.149      0.374      0.649      0.456       0.379
+owns_mobile                                       0.792      0.968      0.979      0.999      1.000      0.993       0.969
+owns_two_wheeler                                  0.166      0.384      0.396      0.765      0.807      0.788       0.609
+owns_fridge                                       0.186      0.424      0.179      0.443      0.797      0.542       0.449
+owns_car                                          0.006      0.125      0.006      0.041      0.172      0.102       0.072
+owns_land                                         0.885      0.633      0.977      0.986      0.893      0.977       0.929
+dwelling_rented                                   0.094      0.614      0.031      0.028      0.259      0.050       0.128
+ration_card_AAY_BPL_PHH                           0.668      0.201      0.754      0.679      0.421      0.637       0.600
+head_graduate_or_above                            0.025      0.358      0.020      0.068      0.262      0.118       0.121
+head_female                                       0.377      0.252      0.109      0.105      0.126      0.107       0.150
+median_head_age                                  60.000     30.000     45.000     49.000     46.000     48.000      48.000
+livelihood: Casual labour                         0.238      0.066      0.477      0.230      0.107      0.296       0.252
+livelihood: No earning activity                   0.394      0.422      0.036      0.030      0.061      0.049       0.106
+livelihood: Regular salary                        0.078      0.376      0.107      0.153      0.470      0.207       0.227
+livelihood: Self-employed: farming                0.201      0.030      0.237      0.379      0.077      0.238       0.224
+livelihood: Self-employed: non-farm               0.088      0.106      0.142      0.207      0.285      0.209       0.192
+segment     State_name  share
+     S1     Tamil Nadu  0.118
+     S1    West Bengal  0.111
+     S1 Andhra Pradesh  0.110
+     S1  Uttar Pradesh  0.087
+     S1    Maharashtra  0.083
+     S2    Maharashtra  0.127
+     S2     Tamil Nadu  0.124
+     S2      Karnataka  0.104
+     S2      Telangana  0.083
+     S2         Kerala  0.073
+     S3  Uttar Pradesh  0.217
+     S3          Bihar  0.164
+     S3    West Bengal  0.124
+     S3    Maharashtra  0.067
+     S3         Odisha  0.057
+     S4  Uttar Pradesh  0.184
+     S4    Maharashtra  0.090
+     S4          Bihar  0.087
+     S4    West Bengal  0.081
+     S4      Rajasthan  0.070
+     S5    Maharashtra  0.136
+     S5     Tamil Nadu  0.112
+     S5        Gujarat  0.071
+     S5    West Bengal  0.068
+     S5  Uttar Pradesh  0.068
+     S6     Tamil Nadu  0.110
+     S6  Uttar Pradesh  0.101
+     S6      Telangana  0.091
+     S6 Madhya Pradesh  0.086
+     S6      Karnataka  0.079
+  segment basket  ≥₹500  ≥₹1,000  ≥₹2,000  ≥₹3,000  ≥₹5,000
+       S1  broad  0.580    0.288    0.063    0.010    0.000
+       S1   main  0.943    0.853    0.580    0.344    0.108
+       S2  broad  0.756    0.579    0.340    0.198    0.066
+       S2   main  0.991    0.974    0.869    0.723    0.494
+       S3  broad  0.880    0.640    0.237    0.071    0.007
+       S3   main  0.999    0.997    0.959    0.829    0.447
+       S4  broad  0.948    0.789    0.424    0.191    0.035
+       S4   main  1.000    1.000    0.994    0.960    0.759
+       S5  broad  0.964    0.836    0.543    0.322    0.102
+       S5   main  1.000    1.000    0.997    0.979    0.882
+       S6  broad  1.000    0.999    0.952    0.789    0.414
+       S6   main  1.000    1.000    0.999    0.988    0.908
+All India  broad  0.890    0.724    0.428    0.246    0.087
+All India   main  0.993    0.981    0.934    0.856    0.650
+                                             measure  spending groups  segments
+                                free cash (₹, broad)            0.067     0.152
+log free cash (broad, households with free cash > 0)            0.062     0.202
+                     free cash per person (₹, broad)            0.163     0.184
+households with zero or negative broad free cash (left out of the log row only): 652

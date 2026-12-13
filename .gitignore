@@ -1,0 +1,11 @@
+raw/
+data/
+outputs/step1_excel_check.xlsx
+outputs/step2_excel_check.xlsx
+outputs/step4_excel_check.xlsx
+outputs/step5_excel_check.xlsx
+__pycache__/
+.DS_Store
+*.tmp
+.venv/
+.pytest_cache/
